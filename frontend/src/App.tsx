@@ -3,12 +3,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import {
   Leaf,
   Droplets,
-  Sun,
   AlertCircle,
   CheckCircle2,
   RefreshCcw,
   Sprout,
-  Activity,
   Trees,
   ThermometerSnowflake,
 } from "lucide-react";
@@ -77,10 +75,10 @@ const App: React.FC = () => {
           </div>
         </div>
         <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 mb-2">
-          L'Intuition <span className="text-green-600">Verte v2.0</span>
+          L'Intuition <span className="text-green-600">Verte</span>
         </h1>
         <p className="text-slate-500 italic">
-          Réseau Bayésien multi-observations (5 points de contrôle)
+          Diagnostic intelligent par réseau bayésien
         </p>
       </motion.div>
 
@@ -92,8 +90,8 @@ const App: React.FC = () => {
           className="bg-white/70 backdrop-blur-md border border-white rounded-3xl shadow-xl p-8"
         >
           <h2 className="text-xl font-bold mb-6 flex items-center gap-2">
-            <Activity className="text-green-500" size={20} />
-            Check-list de Santé
+            <Leaf className="text-green-500" size={20} />
+            Observations
           </h2>
 
           <div className="space-y-5">
@@ -262,7 +260,7 @@ const App: React.FC = () => {
                   <div className="mt-12 p-5 bg-emerald-900/20 rounded-2xl border border-emerald-500/30 text-sm text-emerald-100 italic leading-relaxed">
                     L'IA a croisé vos 5 points de données. Contrairement à un
                     algorithme classique, elle a pris en compte que certains
-                    signes (comme les taches) peuvent atténuer ou renforcer la
+                    signes, comme les taches, peuvent atténuer ou renforcer la
                     probabilité d'une erreur d'arrosage.
                   </div>
                 </motion.div>
